@@ -1,0 +1,7 @@
+runtime/
+*.log
+*.tmp
+.DS_Store
+cache/
+**/cache/
+*.cache
